@@ -140,7 +140,7 @@
             "id": 75682625,
             "language": "C++",
             "license": "BSD-3-Clause",
-            "last_commit": "2026-11-12T03:31:21Z",
+            "last_commit": "2026-12-01T01:42:25Z",
             "open_issues": 0,
             "owner": "ROBOTIS-GIT",
             "repo": "hls_lfcd_lds_driver",
@@ -170,7 +170,7 @@
             "id": 455466035,
             "language": "C++",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-12T03:31:14Z",
+            "last_commit": "2026-12-01T01:42:28Z",
             "open_issues": 0,
             "owner": "ROBOTIS-GIT",
             "repo": "ld08_driver",
@@ -1366,7 +1366,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T13:34:56.509Z",
+    "last_updated": "2026-12-01T20:59:04.107Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome 2D LiDAR list - specs, protocols, wiring, code, identification photos/videos, performance evaluations",
@@ -1378,7 +1378,7 @@
       "open_issues": 1,
       "owner": "kaiaai",
       "repo": "awesome-2d-lidars",
-      "stars": 136,
+      "stars": 137,
       "topics": [
         "2d-lidar",
         "arduino",
